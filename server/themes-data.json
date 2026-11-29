@@ -1,0 +1,1574 @@
+{
+  "palettes": {
+    "Mehndi": [
+      {
+        "n": "Henna Emerald",
+        "bg": "linear-gradient(150deg,#04301F,#0B5136 55%,#12805C)",
+        "ink": "#EBFFF5",
+        "acc": "#E9CD8A",
+        "img": "/assets/mehndi.webp"
+      },
+      {
+        "n": "Marigold Glow",
+        "bg": "linear-gradient(150deg,#8A6D00,#E3B505 55%,#F2B134)",
+        "ink": "#2E2703",
+        "acc": "#FFF3B0",
+        "img": "/assets/mehndi.webp"
+      },
+      {
+        "n": "Leaf & Gold",
+        "bg": "linear-gradient(150deg,#06281A,#14532D 60%,#C9A86A)",
+        "ink": "#F7F3E3",
+        "acc": "#E9CD8A",
+        "img": "/assets/mehndi.webp"
+      },
+      {
+        "n": "Mehndi Rose",
+        "bg": "linear-gradient(150deg,#7A2A44,#B04A6B 55%,#D98E9F)",
+        "ink": "#FFF2F5",
+        "acc": "#F3D9A4",
+        "img": "/assets/mehndi.webp"
+      },
+      {
+        "n": "Pistachio Night",
+        "bg": "linear-gradient(150deg,#1E3D2A,#3E7D3A 55%,#7CB342)",
+        "ink": "#F2FBEF",
+        "acc": "#F3E5AB",
+        "img": "/assets/mehndi.webp"
+      },
+      {
+        "n": "Saffron Henna",
+        "bg": "linear-gradient(150deg,#8A4A00,#D97706 55%,#F2B134)",
+        "ink": "#FFF7E0",
+        "acc": "#FFE9A8",
+        "img": "/assets/mehndi.webp"
+      },
+      {
+        "n": "Emerald Jaali",
+        "bg": "linear-gradient(150deg,#04222B,#0E4A5A 55%,#177E89)",
+        "ink": "#EAFBF8",
+        "acc": "#E9CD8A",
+        "img": "/assets/mehndi.webp"
+      },
+      {
+        "n": "Mint Celebration",
+        "bg": "linear-gradient(160deg,#FFFFFF,#EAF7EE 55%,#D2EBDA)",
+        "ink": "#1E4D2E",
+        "acc": "#C9A227",
+        "img": "/assets/mehndi.webp"
+      },
+      {
+        "n": "Royal Mehndi",
+        "bg": "linear-gradient(150deg,#3D1A4A,#6D2A7A 55%,#9C4A9E)",
+        "ink": "#FDF2FF",
+        "acc": "#F3D9A4",
+        "img": "/assets/mehndi.webp"
+      },
+      {
+        "n": "Golden Palm",
+        "bg": "linear-gradient(150deg,#6B4420,#A8762A 55%,#E9CD8A)",
+        "ink": "#FFF6E3",
+        "acc": "#FFF3D6",
+        "img": "/assets/mehndi.webp"
+      }
+    ],
+    "Nikah": [
+      {
+        "n": "Ivory & Gold",
+        "bg": "linear-gradient(160deg,#FFFFFF,#FBF6EC 55%,#F3ECDA)",
+        "ink": "#4A3A22",
+        "acc": "#C9A227",
+        "img": "/assets/nikah.jpg"
+      },
+      {
+        "n": "Noor Gold",
+        "bg": "linear-gradient(150deg,#06281A,#14532D 60%,#C9A86A)",
+        "ink": "#F7F3E3",
+        "acc": "#E9CD8A",
+        "img": "/assets/nikah.jpg"
+      },
+      {
+        "n": "Royal Maroon",
+        "bg": "linear-gradient(150deg,#4A0C16,#7F1D2E 55%,#A8323F)",
+        "ink": "#FFF2F3",
+        "acc": "#E9CD8A",
+        "img": "/assets/nikah.jpg"
+      },
+      {
+        "n": "Blush Pearl",
+        "bg": "linear-gradient(160deg,#FFFFFF,#FDF0F3 55%,#F9DEE6)",
+        "ink": "#7A2A44",
+        "acc": "#D98E04",
+        "img": "/assets/nikah.jpg"
+      },
+      {
+        "n": "Emerald Night",
+        "bg": "linear-gradient(150deg,#06281A,#0B5136 55%,#12805C)",
+        "ink": "#EBFFF5",
+        "acc": "#E9CD8A",
+        "img": "/assets/nikah.jpg"
+      },
+      {
+        "n": "Champagne Silk",
+        "bg": "linear-gradient(160deg,#FBF6EC,#F5EBD7 55%,#EFDFC0)",
+        "ink": "#54432A",
+        "acc": "#C9A227",
+        "img": "/assets/nikah.jpg"
+      },
+      {
+        "n": "Sapphire Noor",
+        "bg": "linear-gradient(150deg,#0B2A5B,#14417F 55%,#1D5FA8)",
+        "ink": "#F2F7FF",
+        "acc": "#E9CD8A",
+        "img": "/assets/nikah.jpg"
+      },
+      {
+        "n": "Rose Marble",
+        "bg": "linear-gradient(160deg,#FFFFFF,#F7F3EC 55%,#EFE7D8)",
+        "ink": "#4A3A22",
+        "acc": "#E59AB0",
+        "img": "/assets/nikah.jpg"
+      },
+      {
+        "n": "Teal Arabesque",
+        "bg": "linear-gradient(150deg,#06333D,#0E5A5A 55%,#2A9D8F)",
+        "ink": "#EAFBF8",
+        "acc": "#E9CD8A",
+        "img": "/assets/nikah.jpg"
+      },
+      {
+        "n": "Golden Gatefold",
+        "bg": "linear-gradient(150deg,#8A6D3B,#C9A86A 55%,#E9CD8A)",
+        "ink": "#2E2410",
+        "acc": "#FFF3D6",
+        "img": "/assets/nikah.jpg"
+      }
+    ],
+    "Baraat": [
+      {
+        "n": "Baraat Royal",
+        "bg": "linear-gradient(150deg,#4A0C16,#8A1C2E 55%,#C2435E)",
+        "ink": "#FFF2F3",
+        "acc": "#E9CD8A",
+        "img": "/assets/couple-shaadi.webp"
+      },
+      {
+        "n": "Dhol Crimson",
+        "bg": "linear-gradient(150deg,#6D1220,#A4133C 55%,#E05260)",
+        "ink": "#FFF2F3",
+        "acc": "#F3D9A4",
+        "img": "/assets/couple-shaadi.webp"
+      },
+      {
+        "n": "Sehra Gold",
+        "bg": "linear-gradient(150deg,#6B4420,#A8762A 55%,#E9CD8A)",
+        "ink": "#FFF6E3",
+        "acc": "#FFF3D6",
+        "img": "/assets/couple-shaadi.webp"
+      },
+      {
+        "n": "Procession Emerald",
+        "bg": "linear-gradient(150deg,#04301F,#0B5136 55%,#12805C)",
+        "ink": "#EBFFF5",
+        "acc": "#E9CD8A",
+        "img": "/assets/couple-shaadi.webp"
+      },
+      {
+        "n": "Baraat Night",
+        "bg": "linear-gradient(150deg,#101828,#1E2A44 55%,#34456B)",
+        "ink": "#EDF3FF",
+        "acc": "#E9CD8A",
+        "img": "/assets/couple-shaadi.webp"
+      },
+      {
+        "n": "Marigold Baraat",
+        "bg": "linear-gradient(150deg,#8A4A00,#D97706 55%,#F2B134)",
+        "ink": "#FFF7E0",
+        "acc": "#FFE9A8",
+        "img": "/assets/couple-shaadi.webp"
+      },
+      {
+        "n": "Teal Procession",
+        "bg": "linear-gradient(150deg,#04222B,#0E4A5A 55%,#177E89)",
+        "ink": "#EAFBF8",
+        "acc": "#FFD166",
+        "img": "/assets/couple-shaadi.webp"
+      },
+      {
+        "n": "Magenta Dholki",
+        "bg": "linear-gradient(150deg,#57103C,#9C1D64 55%,#C2435E)",
+        "ink": "#FFF2F8",
+        "acc": "#FDE68A",
+        "img": "/assets/couple-shaadi.webp"
+      },
+      {
+        "n": "Ivory Baraat",
+        "bg": "linear-gradient(160deg,#FFFFFF,#FBF6EC 55%,#F3ECDA)",
+        "ink": "#4A3A22",
+        "acc": "#C9A227",
+        "img": "/assets/couple-shaadi.webp"
+      },
+      {
+        "n": "Sapphire Baraat",
+        "bg": "linear-gradient(150deg,#0B2A5B,#14417F 55%,#1D5FA8)",
+        "ink": "#F2F7FF",
+        "acc": "#E9CD8A",
+        "img": "/assets/couple-shaadi.webp"
+      }
+    ],
+    "Walima": [
+      {
+        "n": "Walima Royal",
+        "bg": "linear-gradient(150deg,#4A0C16,#7F1D2E 55%,#A8323F)",
+        "ink": "#FFF2F3",
+        "acc": "#E9CD8A",
+        "img": "/assets/walima.jpg"
+      },
+      {
+        "n": "Emerald Pearl",
+        "bg": "linear-gradient(150deg,#04301F,#0B5136 55%,#14532D)",
+        "ink": "#F2FBF5",
+        "acc": "#E9CD8A",
+        "img": "/assets/walima.jpg"
+      },
+      {
+        "n": "Bronze Evening",
+        "bg": "linear-gradient(150deg,#3D2A10,#7A5A1E 55%,#C9A86A)",
+        "ink": "#FFF6E3",
+        "acc": "#FFE9A8",
+        "img": "/assets/walima.jpg"
+      },
+      {
+        "n": "Midnight Sapphire",
+        "bg": "linear-gradient(150deg,#0E1E3E,#1E3A5F 55%,#2C5282)",
+        "ink": "#EDF3FF",
+        "acc": "#E9CD8A",
+        "img": "/assets/walima.jpg"
+      },
+      {
+        "n": "Crimson & Gold",
+        "bg": "linear-gradient(150deg,#6D1220,#A4133C 55%,#C2435E)",
+        "ink": "#FFF2F3",
+        "acc": "#F3D9A4",
+        "img": "/assets/walima.jpg"
+      },
+      {
+        "n": "Ivory Reception",
+        "bg": "linear-gradient(160deg,#FFFFFF,#FBF6EC 55%,#F3ECDA)",
+        "ink": "#4A3A22",
+        "acc": "#C9A227",
+        "img": "/assets/walima.jpg"
+      },
+      {
+        "n": "Teal Dargah",
+        "bg": "linear-gradient(150deg,#04222B,#0E4A5A 55%,#177E89)",
+        "ink": "#EAFBF8",
+        "acc": "#E9CD8A",
+        "img": "/assets/walima.jpg"
+      },
+      {
+        "n": "Blush Gala",
+        "bg": "linear-gradient(160deg,#FFFFFF,#FDF0F3 55%,#F9DEE6)",
+        "ink": "#7A2A44",
+        "acc": "#D98E04",
+        "img": "/assets/walima.jpg"
+      },
+      {
+        "n": "Olive Heart",
+        "bg": "linear-gradient(160deg,#FFFFFF,#F6F9EF 55%,#E9F1DA)",
+        "ink": "#3E4A1E",
+        "acc": "#7C8A3C",
+        "img": "/assets/walima.jpg"
+      },
+      {
+        "n": "Golden Bloom",
+        "bg": "linear-gradient(160deg,#FBF6EC,#F5EBD7 55%,#EFDFC0)",
+        "ink": "#54432A",
+        "acc": "#C9A227",
+        "img": "/assets/walima.jpg"
+      }
+    ],
+    "Haldi": [
+      {
+        "n": "Turmeric Sun",
+        "bg": "linear-gradient(150deg,#8A6D00,#E3B505 55%,#F2B134)",
+        "ink": "#2E2703",
+        "acc": "#FFF3B0",
+        "img": "/assets/haldi.jpg"
+      },
+      {
+        "n": "Marigold Fest",
+        "bg": "linear-gradient(150deg,#8A2A0B,#C4500F 50%,#E8791D)",
+        "ink": "#FFF4E0",
+        "acc": "#FFD166",
+        "img": "/assets/haldi.jpg"
+      },
+      {
+        "n": "Sunny Marigold",
+        "bg": "linear-gradient(160deg,#FFFDF6,#FDF3E0 55%,#FBE8C8)",
+        "ink": "#7A2A0B",
+        "acc": "#E8791D",
+        "img": "/assets/haldi.jpg"
+      },
+      {
+        "n": "Saffron Morning",
+        "bg": "linear-gradient(150deg,#8A4A00,#D97706 55%,#F2B134)",
+        "ink": "#FFF7E0",
+        "acc": "#FFE9A8",
+        "img": "/assets/haldi.jpg"
+      },
+      {
+        "n": "Golden Turmeric",
+        "bg": "linear-gradient(150deg,#6B4420,#A8762A 55%,#E9CD8A)",
+        "ink": "#FFF6E3",
+        "acc": "#FFF3D6",
+        "img": "/assets/haldi.jpg"
+      },
+      {
+        "n": "Mango Bright",
+        "bg": "linear-gradient(150deg,#C4500F,#E8791D 55%,#F2B134)",
+        "ink": "#FFF4E0",
+        "acc": "#FFD166",
+        "img": "/assets/haldi.jpg"
+      },
+      {
+        "n": "Lemon Bloom",
+        "bg": "linear-gradient(160deg,#FFFFFF,#FFF9DB 55%,#FDE68A)",
+        "ink": "#6B4A00",
+        "acc": "#D97706",
+        "img": "/assets/haldi.jpg"
+      },
+      {
+        "n": "Marigold & Green",
+        "bg": "linear-gradient(150deg,#1E3D2A,#3E7D3A 55%,#F2B134)",
+        "ink": "#FFF9DB",
+        "acc": "#FFE9A8",
+        "img": "/assets/haldi.jpg"
+      },
+      {
+        "n": "Sunrise Haldi",
+        "bg": "linear-gradient(150deg,#9A3412,#EA580C 55%,#FB923C)",
+        "ink": "#FFF4E0",
+        "acc": "#FDE68A",
+        "img": "/assets/haldi.jpg"
+      },
+      {
+        "n": "Cream & Gold",
+        "bg": "linear-gradient(160deg,#FFFFFF,#FBF6EC 55%,#F3ECDA)",
+        "ink": "#4A3A22",
+        "acc": "#C9A227",
+        "img": "/assets/haldi.jpg"
+      }
+    ],
+    "Sangeet": [
+      {
+        "n": "Sangeet Nights",
+        "bg": "linear-gradient(150deg,#3D1A4A,#6D2A7A 55%,#9C4A9E)",
+        "ink": "#FDF2FF",
+        "acc": "#F3D9A4",
+        "img": "/assets/sangeet.jpg"
+      },
+      {
+        "n": "Marigold Fest",
+        "bg": "linear-gradient(150deg,#8A2A0B,#C4500F 50%,#E8791D)",
+        "ink": "#FFF4E0",
+        "acc": "#FFD166",
+        "img": "/assets/sangeet.jpg"
+      },
+      {
+        "n": "Peacock Emerald",
+        "bg": "linear-gradient(150deg,#06333D,#0E5A5A 55%,#2A9D8F)",
+        "ink": "#EAFBF8",
+        "acc": "#FFD166",
+        "img": "/assets/sangeet.jpg"
+      },
+      {
+        "n": "Festive Lights",
+        "bg": "linear-gradient(150deg,#7A1F3D,#B04A6B 55%,#E8791D)",
+        "ink": "#FFF2F5",
+        "acc": "#FFD166",
+        "img": "/assets/sangeet.jpg"
+      },
+      {
+        "n": "Golden Dhol",
+        "bg": "linear-gradient(150deg,#6B4420,#A8762A 55%,#E9CD8A)",
+        "ink": "#FFF6E3",
+        "acc": "#FFF3D6",
+        "img": "/assets/sangeet.jpg"
+      },
+      {
+        "n": "Magenta Beats",
+        "bg": "linear-gradient(150deg,#7A1145,#C2435E 55%,#E879A8)",
+        "ink": "#FFF2F5",
+        "acc": "#F3D9A4",
+        "img": "/assets/sangeet.jpg"
+      },
+      {
+        "n": "Indigo Dance",
+        "bg": "linear-gradient(150deg,#1E1B4B,#4338CA 55%,#7C6CF0)",
+        "ink": "#F2F3FF",
+        "acc": "#FDE68A",
+        "img": "/assets/sangeet.jpg"
+      },
+      {
+        "n": "Crimson Rhythm",
+        "bg": "linear-gradient(150deg,#6D1220,#A4133C 55%,#C2435E)",
+        "ink": "#FFF2F3",
+        "acc": "#F3D9A4",
+        "img": "/assets/sangeet.jpg"
+      },
+      {
+        "n": "Teal Celebration",
+        "bg": "linear-gradient(150deg,#04222B,#0E4A5A 55%,#177E89)",
+        "ink": "#EAFBF8",
+        "acc": "#FFD166",
+        "img": "/assets/sangeet.jpg"
+      },
+      {
+        "n": "Sunset Sangeet",
+        "bg": "linear-gradient(150deg,#9A3412,#EA580C 55%,#F2B134)",
+        "ink": "#FFF4E0",
+        "acc": "#FDE68A",
+        "img": "/assets/sangeet.jpg"
+      }
+    ],
+    "Vivah": [
+      {
+        "n": "Sacred Vivah",
+        "bg": "linear-gradient(150deg,#7A1F3D,#B04A6B 55%,#C4500F)",
+        "ink": "#FFF2F5",
+        "acc": "#FFD166",
+        "img": "/assets/vivah.jpg"
+      },
+      {
+        "n": "Mughal Arch",
+        "bg": "linear-gradient(160deg,#FBF3DC,#F5E5BE 55%,#EDD49E)",
+        "ink": "#6B3408",
+        "acc": "#C9A227",
+        "img": "/assets/vivah.jpg"
+      },
+      {
+        "n": "Krishna Blue",
+        "bg": "linear-gradient(150deg,#0B2A5B,#14417F 55%,#1D5FA8)",
+        "ink": "#F2F7FF",
+        "acc": "#E9CD8A",
+        "img": "/assets/vivah.jpg"
+      },
+      {
+        "n": "South Marigold",
+        "bg": "linear-gradient(160deg,#FDFDF4,#F3F6E4 55%,#E8F0D2)",
+        "ink": "#7A1F3D",
+        "acc": "#E3B505",
+        "img": "/assets/vivah.jpg"
+      },
+      {
+        "n": "Emerald Acrylic",
+        "bg": "linear-gradient(150deg,#0E2B1E,#143D2A 55%,#1C5138)",
+        "ink": "#F5FBF6",
+        "acc": "#E8B4B8",
+        "img": "/assets/vivah.jpg"
+      },
+      {
+        "n": "Golden Bells",
+        "bg": "linear-gradient(160deg,#FFFDF6,#FDF3E0 55%,#FBE8C8)",
+        "ink": "#7A2A0B",
+        "acc": "#E8791D",
+        "img": "/assets/vivah.jpg"
+      },
+      {
+        "n": "Temple Red",
+        "bg": "linear-gradient(150deg,#6D1220,#A4133C 55%,#E8791D)",
+        "ink": "#FFF2F3",
+        "acc": "#FFD166",
+        "img": "/assets/vivah.jpg"
+      },
+      {
+        "n": "Peacock Gold",
+        "bg": "linear-gradient(150deg,#06333D,#0E5A5A 55%,#C9A86A)",
+        "ink": "#EAFBF8",
+        "acc": "#E9CD8A",
+        "img": "/assets/vivah.jpg"
+      },
+      {
+        "n": "Ivory Vivah",
+        "bg": "linear-gradient(160deg,#FFFFFF,#FBF6EC 55%,#F3ECDA)",
+        "ink": "#4A3A22",
+        "acc": "#C9A227",
+        "img": "/assets/vivah.jpg"
+      },
+      {
+        "n": "Rose Vivah",
+        "bg": "linear-gradient(160deg,#FFFFFF,#FDF0F3 55%,#F9DEE6)",
+        "ink": "#7A2A44",
+        "acc": "#D98E04",
+        "img": "/assets/vivah.jpg"
+      }
+    ],
+    "Birthday": [
+      {
+        "n": "Birthday Pop",
+        "bg": "linear-gradient(150deg,#7A1145,#C2435E 55%,#E879A8)",
+        "ink": "#FFF2F5",
+        "acc": "#FDE68A",
+        "img": "/assets/birthday.webp"
+      },
+      {
+        "n": "Confetti Fun",
+        "bg": "linear-gradient(150deg,#1D4ED8,#2F7DF6 55%,#38BDF8)",
+        "ink": "#F2F7FF",
+        "acc": "#FDE68A",
+        "img": "/assets/birthday-party.jpg"
+      },
+      {
+        "n": "Balloon Bright",
+        "bg": "linear-gradient(150deg,#9A3412,#EA580C 55%,#F2B134)",
+        "ink": "#FFF4E0",
+        "acc": "#FDE68A",
+        "img": "/assets/birthday.webp"
+      },
+      {
+        "n": "Mint Party",
+        "bg": "linear-gradient(160deg,#FFFFFF,#EAF7EE 55%,#D2EBDA)",
+        "ink": "#1E4D2E",
+        "acc": "#C9A227",
+        "img": "/assets/birthday-party.jpg"
+      },
+      {
+        "n": "Candy Pink",
+        "bg": "linear-gradient(160deg,#FFFFFF,#FDF0F3 55%,#F9DEE6)",
+        "ink": "#7A2A44",
+        "acc": "#D98E04",
+        "img": "/assets/birthday.webp"
+      },
+      {
+        "n": "Starry Night",
+        "bg": "linear-gradient(150deg,#1E1B4B,#4338CA 55%,#7C6CF0)",
+        "ink": "#F2F3FF",
+        "acc": "#FDE68A",
+        "img": "/assets/birthday-party.jpg"
+      },
+      {
+        "n": "Sunshine Day",
+        "bg": "linear-gradient(160deg,#FFFDF6,#FDF3E0 55%,#FBE8C8)",
+        "ink": "#7A2A0B",
+        "acc": "#E8791D",
+        "img": "/assets/birthday.webp"
+      },
+      {
+        "n": "Berry Bash",
+        "bg": "linear-gradient(150deg,#4A0C2E,#7A1F5C 55%,#B04A8A)",
+        "ink": "#FFF2F8",
+        "acc": "#FDE68A",
+        "img": "/assets/birthday-party.jpg"
+      },
+      {
+        "n": "Ocean Splash",
+        "bg": "linear-gradient(150deg,#04222B,#0E4A5A 55%,#38BDF8)",
+        "ink": "#EAFBF8",
+        "acc": "#FDE68A",
+        "img": "/assets/birthday.webp"
+      },
+      {
+        "n": "Golden Year",
+        "bg": "linear-gradient(150deg,#6B4420,#A8762A 55%,#E9CD8A)",
+        "ink": "#FFF6E3",
+        "acc": "#FFF3D6",
+        "img": "/assets/birthday-party.jpg"
+      }
+    ],
+    "Corporate": [
+      {
+        "n": "Boardroom Navy",
+        "bg": "linear-gradient(150deg,#0B1F3A,#14315C 55%,#1D4E89)",
+        "ink": "#EFF5FF",
+        "acc": "#C9A86A",
+        "img": "/assets/corporate.png"
+      },
+      {
+        "n": "Charcoal Executive",
+        "bg": "linear-gradient(150deg,#17181C,#2A2C33 55%,#3F434E)",
+        "ink": "#F4F4F5",
+        "acc": "#C9A86A",
+        "img": "/assets/corporate.png"
+      },
+      {
+        "n": "Teal Summit",
+        "bg": "linear-gradient(150deg,#06333D,#0E5A5A 55%,#2A9D8F)",
+        "ink": "#EAFBF8",
+        "acc": "#E9CD8A",
+        "img": "/assets/corporate.png"
+      },
+      {
+        "n": "Slate & Silver",
+        "bg": "linear-gradient(160deg,#FFFFFF,#EEF1F5 55%,#DCE2EA)",
+        "ink": "#22304A",
+        "acc": "#7A8AA0",
+        "img": "/assets/corporate.png"
+      },
+      {
+        "n": "Midnight Gala",
+        "bg": "linear-gradient(150deg,#101828,#1E2A44 55%,#34456B)",
+        "ink": "#EDF3FF",
+        "acc": "#E9CD8A",
+        "img": "/assets/corporate.png"
+      },
+      {
+        "n": "Burgundy Boardroom",
+        "bg": "linear-gradient(150deg,#2E0A12,#57182B 55%,#7F1D2E)",
+        "ink": "#FFF2F3",
+        "acc": "#E9CD8A",
+        "img": "/assets/corporate.png"
+      },
+      {
+        "n": "Emerald Corporate",
+        "bg": "linear-gradient(150deg,#06281A,#14532D 55%,#1F7A4D)",
+        "ink": "#EBFFF5",
+        "acc": "#E9CD8A",
+        "img": "/assets/corporate.png"
+      },
+      {
+        "n": "Sky Conference",
+        "bg": "linear-gradient(150deg,#0B2A5B,#14417F 55%,#38BDF8)",
+        "ink": "#F2F7FF",
+        "acc": "#FDE68A",
+        "img": "/assets/corporate.png"
+      },
+      {
+        "n": "Gold Awards Night",
+        "bg": "linear-gradient(150deg,#3D2A10,#7A5A1E 55%,#C9A86A)",
+        "ink": "#FFF6E3",
+        "acc": "#FFE9A8",
+        "img": "/assets/corporate.png"
+      },
+      {
+        "n": "Clean White Corporate",
+        "bg": "linear-gradient(160deg,#FFFFFF,#F7F9FC 55%,#E8EDF3)",
+        "ink": "#1D2A44",
+        "acc": "#1D4E89",
+        "img": "/assets/corporate.png"
+      }
+    ],
+    "Other": [
+      {
+        "n": "Celebration Classic",
+        "bg": "linear-gradient(160deg,#FBF6EC,#F5EBD7 55%,#EFDFC0)",
+        "ink": "#54432A",
+        "acc": "#C9A227",
+        "img": "/assets/hero-invite.webp"
+      },
+      {
+        "n": "Festive Emerald",
+        "bg": "linear-gradient(150deg,#04301F,#0B5136 55%,#12805C)",
+        "ink": "#EBFFF5",
+        "acc": "#E9CD8A",
+        "img": "/assets/hero-invite.webp"
+      },
+      {
+        "n": "Royal Custom",
+        "bg": "linear-gradient(150deg,#4A0C16,#7F1D2E 55%,#A8323F)",
+        "ink": "#FFF2F3",
+        "acc": "#E9CD8A",
+        "img": "/assets/hero-invite.webp"
+      },
+      {
+        "n": "Blush Custom",
+        "bg": "linear-gradient(160deg,#FFFFFF,#FDF0F3 55%,#F9DEE6)",
+        "ink": "#7A2A44",
+        "acc": "#D98E04",
+        "img": "/assets/hero-invite.webp"
+      },
+      {
+        "n": "Midnight Custom",
+        "bg": "linear-gradient(150deg,#0E1E3E,#1E3A5F 55%,#2C5282)",
+        "ink": "#EDF3FF",
+        "acc": "#E9CD8A",
+        "img": "/assets/hero-invite.webp"
+      },
+      {
+        "n": "Marigold Custom",
+        "bg": "linear-gradient(150deg,#8A2A0B,#C4500F 50%,#E8791D)",
+        "ink": "#FFF4E0",
+        "acc": "#FFD166",
+        "img": "/assets/hero-invite.webp"
+      },
+      {
+        "n": "Ivory Custom",
+        "bg": "linear-gradient(160deg,#FFFFFF,#F7F3EC 55%,#EFE7D8)",
+        "ink": "#4A3A22",
+        "acc": "#C9A227",
+        "img": "/assets/hero-invite.webp"
+      },
+      {
+        "n": "Sunset Custom",
+        "bg": "linear-gradient(150deg,#9A3412,#EA580C 55%,#F2B134)",
+        "ink": "#FFF4E0",
+        "acc": "#FDE68A",
+        "img": "/assets/hero-invite.webp"
+      },
+      {
+        "n": "Teal Custom",
+        "bg": "linear-gradient(150deg,#06333D,#0E5A5A 55%,#2A9D8F)",
+        "ink": "#EAFBF8",
+        "acc": "#FFD166",
+        "img": "/assets/hero-invite.webp"
+      },
+      {
+        "n": "Golden Custom",
+        "bg": "linear-gradient(150deg,#6B4420,#A8762A 55%,#E9CD8A)",
+        "ink": "#FFF6E3",
+        "acc": "#FFF3D6",
+        "img": "/assets/hero-invite.webp"
+      }
+    ],
+    "Engagement": [
+      {
+        "n": "Rose Gold",
+        "bg": "linear-gradient(160deg,#FFFFFF,#FDF0F3 55%,#F9DEE6)",
+        "ink": "#7A2A44",
+        "acc": "#D98E04",
+        "img": "/assets/engagement.jpg"
+      },
+      {
+        "n": "Blush Seal",
+        "bg": "linear-gradient(150deg,#F9DEE4,#F2C4CE 55%,#EBA9B8)",
+        "ink": "#57182B",
+        "acc": "#B08D4F",
+        "img": "/assets/engagement.jpg"
+      },
+      {
+        "n": "Champagne Rings",
+        "bg": "linear-gradient(160deg,#FBF6EC,#F5EBD7 55%,#EFDFC0)",
+        "ink": "#54432A",
+        "acc": "#C9A227",
+        "img": "/assets/engagement.jpg"
+      },
+      {
+        "n": "Burgundy Love",
+        "bg": "linear-gradient(150deg,#4A0C16,#7F1D2E 55%,#A8323F)",
+        "ink": "#FFF2F3",
+        "acc": "#E9CD8A",
+        "img": "/assets/engagement.jpg"
+      },
+      {
+        "n": "Pearl White",
+        "bg": "linear-gradient(160deg,#FFFFFF,#F7F3EC 55%,#EFE7D8)",
+        "ink": "#4A3A22",
+        "acc": "#E59AB0",
+        "img": "/assets/engagement.jpg"
+      },
+      {
+        "n": "Sagan Blossom",
+        "bg": "linear-gradient(160deg,#FFFFFF,#FDF3F6 55%,#F9E3EB)",
+        "ink": "#7A2A44",
+        "acc": "#D98E04",
+        "img": "/assets/engagement.jpg"
+      },
+      {
+        "n": "Golden Promise",
+        "bg": "linear-gradient(150deg,#8A6D3B,#C9A86A 55%,#E9CD8A)",
+        "ink": "#2E2410",
+        "acc": "#FFF3D6",
+        "img": "/assets/engagement.jpg"
+      },
+      {
+        "n": "Lavender Vows",
+        "bg": "linear-gradient(150deg,#3D1A4A,#6D2A7A 55%,#9C4A9E)",
+        "ink": "#FDF2FF",
+        "acc": "#F3D9A4",
+        "img": "/assets/engagement.jpg"
+      },
+      {
+        "n": "Emerald Promise",
+        "bg": "linear-gradient(150deg,#04301F,#0B5136 55%,#12805C)",
+        "ink": "#EBFFF5",
+        "acc": "#E9CD8A",
+        "img": "/assets/engagement.jpg"
+      },
+      {
+        "n": "Save the Date",
+        "bg": "linear-gradient(160deg,#FFFFFF,#FBF7EE 55%,#F3ECDA)",
+        "ink": "#4A3A22",
+        "acc": "#C9A227",
+        "img": "/assets/engagement.jpg"
+      }
+    ],
+    "Qawwali Night": [
+      {
+        "n": "Midnight Dargah",
+        "bg": "linear-gradient(150deg,#04160F,#07332A 55%,#0B5136)",
+        "ink": "#EAFBF2",
+        "acc": "#E9CD8A",
+        "img": "/assets/qawwali.jpg"
+      },
+      {
+        "n": "Sufi Emerald",
+        "bg": "linear-gradient(150deg,#06281A,#14532D 55%,#2A9D8F)",
+        "ink": "#EBFFF5",
+        "acc": "#F3D9A4",
+        "img": "/assets/qawwali.jpg"
+      },
+      {
+        "n": "Lamp Glow",
+        "bg": "linear-gradient(150deg,#2E1A03,#7A4A0B 55%,#C98A1B)",
+        "ink": "#FFF6E0",
+        "acc": "#FFE9A8",
+        "img": "/assets/qawwali.jpg"
+      },
+      {
+        "n": "Maroon Mehfil",
+        "bg": "linear-gradient(150deg,#33060F,#57182B 55%,#7F1D2E)",
+        "ink": "#FFF2F3",
+        "acc": "#E9CD8A",
+        "img": "/assets/qawwali.jpg"
+      },
+      {
+        "n": "Indigo Raag",
+        "bg": "linear-gradient(150deg,#12102E,#2A2460 55%,#4338CA)",
+        "ink": "#F0EFFF",
+        "acc": "#FDE68A",
+        "img": "/assets/qawwali.jpg"
+      },
+      {
+        "n": "Teal Shrine",
+        "bg": "linear-gradient(150deg,#04222B,#0E4A5A 55%,#177E89)",
+        "ink": "#EAFBF8",
+        "acc": "#E9CD8A",
+        "img": "/assets/qawwali.jpg"
+      },
+      {
+        "n": "Amber Night",
+        "bg": "linear-gradient(150deg,#8A4A00,#D97706 55%,#F2B134)",
+        "ink": "#FFF7E0",
+        "acc": "#FFE9A8",
+        "img": "/assets/qawwali.jpg"
+      },
+      {
+        "n": "Rose Qawwali",
+        "bg": "linear-gradient(150deg,#57182B,#8A2A44 55%,#B04A6B)",
+        "ink": "#FFF2F5",
+        "acc": "#F3D9A4",
+        "img": "/assets/qawwali.jpg"
+      },
+      {
+        "n": "Ivory Mehfil",
+        "bg": "linear-gradient(160deg,#FFFFFF,#FBF6EC 55%,#F3ECDA)",
+        "ink": "#4A3A22",
+        "acc": "#C9A227",
+        "img": "/assets/qawwali.jpg"
+      },
+      {
+        "n": "Peacock Night",
+        "bg": "linear-gradient(150deg,#06333D,#0E5A5A 55%,#C9A86A)",
+        "ink": "#EAFBF8",
+        "acc": "#FFD166",
+        "img": "/assets/qawwali.jpg"
+      }
+    ],
+    "Aqiqah": [
+      {
+        "n": "Baby Blush",
+        "bg": "linear-gradient(160deg,#FFFFFF,#FDF0F3 55%,#F9DEE6)",
+        "ink": "#7A2A44",
+        "acc": "#E59AB0",
+        "img": "/assets/aqiqa.webp"
+      },
+      {
+        "n": "Sky Welcome",
+        "bg": "linear-gradient(160deg,#FFFFFF,#EDF5FF 55%,#D6E7FB)",
+        "ink": "#1D4E89",
+        "acc": "#7FB3E8",
+        "img": "/assets/aqiqa-2.webp"
+      },
+      {
+        "n": "Mint Blessings",
+        "bg": "linear-gradient(160deg,#FFFFFF,#EAF7EE 55%,#D2EBDA)",
+        "ink": "#1E4D2E",
+        "acc": "#C9A227",
+        "img": "/assets/aqiqa.webp"
+      },
+      {
+        "n": "Peach Cradle",
+        "bg": "linear-gradient(160deg,#FFFFFF,#FDF3E7 55%,#FBE3C8)",
+        "ink": "#8A4A1B",
+        "acc": "#E8A15C",
+        "img": "/assets/aqiqa-2.webp"
+      },
+      {
+        "n": "Lavender Dua",
+        "bg": "linear-gradient(160deg,#FFFFFF,#F3EEFB 55%,#E4D9F7)",
+        "ink": "#4A2A6B",
+        "acc": "#B79CE0",
+        "img": "/assets/aqiqa.webp"
+      },
+      {
+        "n": "Cream & Gold",
+        "bg": "linear-gradient(160deg,#FBF6EC,#F5EBD7 55%,#EFDFC0)",
+        "ink": "#54432A",
+        "acc": "#C9A227",
+        "img": "/assets/aqiqa-2.webp"
+      },
+      {
+        "n": "Rose Garden Baby",
+        "bg": "linear-gradient(150deg,#F9DEE4,#F2C4CE 55%,#EBA9B8)",
+        "ink": "#57182B",
+        "acc": "#B08D4F",
+        "img": "/assets/aqiqa.webp"
+      },
+      {
+        "n": "Emerald Welcome",
+        "bg": "linear-gradient(150deg,#04301F,#0B5136 55%,#12805C)",
+        "ink": "#EBFFF5",
+        "acc": "#E9CD8A",
+        "img": "/assets/aqiqa-2.webp"
+      },
+      {
+        "n": "Sunshine Baby",
+        "bg": "linear-gradient(160deg,#FFFDF6,#FDF3E0 55%,#FBE8C8)",
+        "ink": "#7A2A0B",
+        "acc": "#E8791D",
+        "img": "/assets/aqiqa.webp"
+      },
+      {
+        "n": "Pearl White",
+        "bg": "linear-gradient(160deg,#FFFFFF,#F7F3EC 55%,#EFE7D8)",
+        "ink": "#4A3A22",
+        "acc": "#C9A227",
+        "img": "/assets/aqiqa-2.webp"
+      }
+    ],
+    "Anniversary": [
+      {
+        "n": "Ruby Years",
+        "bg": "linear-gradient(150deg,#4A0C16,#7F1D2E 55%,#A8323F)",
+        "ink": "#FFF2F3",
+        "acc": "#E9CD8A",
+        "img": "/assets/anniversary.png"
+      },
+      {
+        "n": "Golden Jubilee",
+        "bg": "linear-gradient(150deg,#6B4420,#A8762A 55%,#E9CD8A)",
+        "ink": "#FFF6E3",
+        "acc": "#FFF3D6",
+        "img": "/assets/couple-pink.webp"
+      },
+      {
+        "n": "Silver Love",
+        "bg": "linear-gradient(160deg,#FFFFFF,#EEF1F5 55%,#DCE2EA)",
+        "ink": "#22304A",
+        "acc": "#7A8AA0",
+        "img": "/assets/hero-couple.jpg"
+      },
+      {
+        "n": "Champagne Toast",
+        "bg": "linear-gradient(160deg,#FBF6EC,#F5EBD7 55%,#EFDFC0)",
+        "ink": "#54432A",
+        "acc": "#C9A227",
+        "img": "/assets/anniversary.png"
+      },
+      {
+        "n": "Emerald Years",
+        "bg": "linear-gradient(150deg,#04301F,#0B5136 55%,#12805C)",
+        "ink": "#EBFFF5",
+        "acc": "#E9CD8A",
+        "img": "/assets/couple-pink.webp"
+      },
+      {
+        "n": "Blush Forever",
+        "bg": "linear-gradient(160deg,#FFFFFF,#FDF0F3 55%,#F9DEE6)",
+        "ink": "#7A2A44",
+        "acc": "#D98E04",
+        "img": "/assets/hero-couple.jpg"
+      },
+      {
+        "n": "Midnight Vows",
+        "bg": "linear-gradient(150deg,#0E1E3E,#1E3A5F 55%,#2C5282)",
+        "ink": "#EDF3FF",
+        "acc": "#E9CD8A",
+        "img": "/assets/anniversary.png"
+      },
+      {
+        "n": "Rosewood Love",
+        "bg": "linear-gradient(150deg,#57182B,#8A2A44 55%,#B04A6B)",
+        "ink": "#FFF2F5",
+        "acc": "#F3D9A4",
+        "img": "/assets/couple-pink.webp"
+      },
+      {
+        "n": "Ivory Memories",
+        "bg": "linear-gradient(160deg,#FFFFFF,#FBF6EC 55%,#F3ECDA)",
+        "ink": "#4A3A22",
+        "acc": "#C9A227",
+        "img": "/assets/hero-couple.jpg"
+      },
+      {
+        "n": "Lavender Years",
+        "bg": "linear-gradient(150deg,#3D1A4A,#6D2A7A 55%,#9C4A9E)",
+        "ink": "#FDF2FF",
+        "acc": "#F3D9A4",
+        "img": "/assets/anniversary.png"
+      }
+    ],
+    "Bridal Shower": [
+      {
+        "n": "Blush Tea Party",
+        "bg": "linear-gradient(160deg,#FFFFFF,#FDF0F3 55%,#F9DEE6)",
+        "ink": "#7A2A44",
+        "acc": "#E59AB0",
+        "img": "/assets/bridal-shower.webp"
+      },
+      {
+        "n": "Rose Gold Shower",
+        "bg": "linear-gradient(150deg,#F9DEE4,#F2C4CE 55%,#EBA9B8)",
+        "ink": "#57182B",
+        "acc": "#B08D4F",
+        "img": "/assets/bride-blue.webp"
+      },
+      {
+        "n": "Lilac Brunch",
+        "bg": "linear-gradient(160deg,#FFFFFF,#F3EEFB 55%,#E4D9F7)",
+        "ink": "#4A2A6B",
+        "acc": "#B79CE0",
+        "img": "/assets/bridal-shower.webp"
+      },
+      {
+        "n": "Mint & Lace",
+        "bg": "linear-gradient(160deg,#FFFFFF,#EAF7EE 55%,#D2EBDA)",
+        "ink": "#1E4D2E",
+        "acc": "#C9A227",
+        "img": "/assets/bride-blue.webp"
+      },
+      {
+        "n": "Peach Shower",
+        "bg": "linear-gradient(160deg,#FFFFFF,#FDF3E7 55%,#FBE3C8)",
+        "ink": "#8A4A1B",
+        "acc": "#E8A15C",
+        "img": "/assets/bridal-shower.webp"
+      },
+      {
+        "n": "Pearl Bride",
+        "bg": "linear-gradient(160deg,#FFFFFF,#F7F3EC 55%,#EFE7D8)",
+        "ink": "#4A3A22",
+        "acc": "#E59AB0",
+        "img": "/assets/bride-blue.webp"
+      },
+      {
+        "n": "Champagne Shower",
+        "bg": "linear-gradient(160deg,#FBF6EC,#F5EBD7 55%,#EFDFC0)",
+        "ink": "#54432A",
+        "acc": "#C9A227",
+        "img": "/assets/bridal-shower.webp"
+      },
+      {
+        "n": "Berry Bride",
+        "bg": "linear-gradient(150deg,#4A0C2E,#7A1F5C 55%,#B04A8A)",
+        "ink": "#FFF2F8",
+        "acc": "#FDE68A",
+        "img": "/assets/bride-blue.webp"
+      },
+      {
+        "n": "Sky Bride",
+        "bg": "linear-gradient(160deg,#FFFFFF,#EDF5FF 55%,#D6E7FB)",
+        "ink": "#1D4E89",
+        "acc": "#7FB3E8",
+        "img": "/assets/bridal-shower.webp"
+      },
+      {
+        "n": "Golden Bride",
+        "bg": "linear-gradient(150deg,#8A6D3B,#C9A86A 55%,#E9CD8A)",
+        "ink": "#2E2410",
+        "acc": "#FFF3D6",
+        "img": "/assets/bride-blue.webp"
+      }
+    ]
+  },
+  "signatures": {
+    "Mehndi": [
+      {
+        "n": "Henna Curtain Opening",
+        "d": "Deep red curtains with gold trim part open to reveal the Mehndi card",
+        "bg": "linear-gradient(150deg,#6D1220,#A4133C 55%,#C2435E)",
+        "ink": "#FFF2F3",
+        "acc": "#E9CD8A",
+        "motif": "mandala",
+        "bgAnim": "curtains",
+        "img": "/assets/mehndi.webp"
+      },
+      {
+        "n": "Mehndi Night Fireworks",
+        "d": "Deep green night with bursting fireworks over the henna celebration",
+        "bg": "linear-gradient(150deg,#06281A,#0B3D2E 55%,#14532D)",
+        "ink": "#EBFFF5",
+        "acc": "#FDE68A",
+        "motif": "crescent",
+        "bgAnim": "fireworks",
+        "img": "/assets/mehndi.webp"
+      },
+      {
+        "n": "Marigold Arch",
+        "d": "Marigold and turmeric glowing under a golden arch",
+        "bg": "linear-gradient(150deg,#8A6D00,#E3B505 55%,#F2B134)",
+        "ink": "#2E2703",
+        "acc": "#FFF3B0",
+        "motif": "flowers",
+        "bgAnim": "arch",
+        "img": "/assets/mehndi.webp"
+      },
+      {
+        "n": "Magenta Doli Arrival",
+        "d": "Hot pink and magenta as the doli arrives through floating petals",
+        "bg": "linear-gradient(150deg,#7A1145,#C2185B 55%,#E879A8)",
+        "ink": "#FFF2F8",
+        "acc": "#FDE68A",
+        "motif": "petals",
+        "bgAnim": "petals",
+        "img": "/assets/mehndi.webp"
+      },
+      {
+        "n": "Henna Sunburst",
+        "d": "Teal night with golden sunburst rays turning behind the names",
+        "bg": "linear-gradient(150deg,#04222B,#0E4A5A 55%,#177E89)",
+        "ink": "#EAFBF8",
+        "acc": "#FFD166",
+        "motif": "geometric",
+        "bgAnim": "sunburst",
+        "img": "/assets/mehndi.webp"
+      },
+      {
+        "n": "Mehndi Confetti Night",
+        "d": "Leaf green celebration with falling confetti and gold sparkles",
+        "bg": "linear-gradient(150deg,#1E3D2A,#3E7D3A 55%,#7CB342)",
+        "ink": "#F2FBEF",
+        "acc": "#FDE68A",
+        "motif": "confetti",
+        "bgAnim": "confetti",
+        "img": "/assets/mehndi.webp"
+      },
+      {
+        "n": "Pistachio Pearl",
+        "d": "Soft pistachio and pearl with gentle bokeh lights",
+        "bg": "linear-gradient(160deg,#FFFFFF,#EAF7EE 55%,#D2EBDA)",
+        "ink": "#1E4D2E",
+        "acc": "#C9A227",
+        "motif": "sparkles",
+        "bgAnim": "bokeh",
+        "img": "/assets/mehndi.webp"
+      },
+      {
+        "n": "Emerald Arch Script",
+        "d": "Emerald mosque arch with flowing orange-gold script names",
+        "bg": "linear-gradient(150deg,#04301F,#0B5136 55%,#12805C)",
+        "ink": "#EBFFF5",
+        "acc": "#F59E0B",
+        "motif": "geometric",
+        "bgAnim": "arch",
+        "img": "/assets/mehndi.webp"
+      },
+      {
+        "n": "Rose Mehndi Shower",
+        "d": "Rose pink with a slow shower of falling petals",
+        "bg": "linear-gradient(150deg,#7A2A44,#B04A6B 55%,#D98E9F)",
+        "ink": "#FFF2F5",
+        "acc": "#F3D9A4",
+        "motif": "flowers",
+        "bgAnim": "petals",
+        "img": "/assets/mehndi.webp"
+      },
+      {
+        "n": "Jaali Arch Gold",
+        "d": "Royal purple jaali arch with fine gold detailing",
+        "bg": "linear-gradient(150deg,#3D1A4A,#6D2A7A 55%,#9C4A9E)",
+        "ink": "#FDF2FF",
+        "acc": "#F3D9A4",
+        "motif": "mandala",
+        "bgAnim": "arch",
+        "img": "/assets/mehndi.webp"
+      },
+      {
+        "n": "Cocoa Checklist Mehndi",
+        "d": "Dark brown and cream checklist card — cover, names, letter, countdown, families, venue, dress code, RSVP and dua",
+        "bg": "linear-gradient(150deg,#2B1A10,#4A2E1B 55%,#6B4420)",
+        "ink": "#FBF3E4",
+        "acc": "#E9CD8A",
+        "motif": "geometric",
+        "bgAnim": "arch",
+        "img": "/assets/mehndi.webp"
+      },
+      {
+        "n": "Golden Mehndi Sunset",
+        "d": "Gold and cream sunset arch with turning rays for the henna evening",
+        "bg": "linear-gradient(150deg,#8A5A13,#C98A1B 55%,#E9CD8A)",
+        "ink": "#FFF6E0",
+        "acc": "#FFF3D6",
+        "motif": "mandala",
+        "bgAnim": "sunburst",
+        "img": "/assets/mehndi.webp"
+      }
+    ],
+    "Nikah": [
+      {
+        "n": "Bismillah Floral Arch",
+        "d": "Blush pink floral arch opening with a Bismillah greeting",
+        "bg": "linear-gradient(160deg,#FFFFFF,#FDF0F3 55%,#F9DEE6)",
+        "ink": "#7A2A44",
+        "acc": "#C9A227",
+        "motif": "flowers",
+        "bgAnim": "arch",
+        "img": "/assets/nikah.jpg"
+      },
+      {
+        "n": "Nikah Pearl",
+        "d": "Pearl and blush with soft bokeh lights for the Nikah ceremony",
+        "bg": "linear-gradient(160deg,#FDF7F4,#F9E8E4 55%,#F2C4CE)",
+        "ink": "#6B2233",
+        "acc": "#C9A227",
+        "motif": "sparkles",
+        "bgAnim": "bokeh",
+        "img": "/assets/nikah.jpg"
+      },
+      {
+        "n": "Emerald Nikah Arch",
+        "d": "Emerald and gold arch for the sacred Nikah",
+        "bg": "linear-gradient(150deg,#06281A,#14532D 60%,#C9A86A)",
+        "ink": "#F7F3E3",
+        "acc": "#E9CD8A",
+        "motif": "crescent",
+        "bgAnim": "arch",
+        "img": "/assets/nikah.jpg"
+      },
+      {
+        "n": "Nikah Night Fireworks",
+        "d": "Night blue mosque mood with bursting fireworks for the Nikah night",
+        "bg": "linear-gradient(150deg,#0B1030,#1E2A5A 55%,#34456B)",
+        "ink": "#EDF3FF",
+        "acc": "#E9CD8A",
+        "motif": "crescent",
+        "bgAnim": "fireworks",
+        "img": "/assets/couple-shaadi.webp"
+      },
+      {
+        "n": "Golden Nikah Sunburst",
+        "d": "Antique gold sunburst rays turning behind the couple's names",
+        "bg": "linear-gradient(150deg,#8A6D3B,#C9A86A 55%,#E9CD8A)",
+        "ink": "#2E2410",
+        "acc": "#FFF3D6",
+        "motif": "mandala",
+        "bgAnim": "sunburst",
+        "img": "/assets/couple-shaadi.webp"
+      },
+      {
+        "n": "Velvet Curtain Nikah",
+        "d": "Deep red velvet curtains part to reveal the Nikah card",
+        "bg": "linear-gradient(150deg,#57182B,#8A2A44 55%,#B04A6B)",
+        "ink": "#FFF2F5",
+        "acc": "#E9CD8A",
+        "motif": "mandala",
+        "bgAnim": "curtains",
+        "img": "/assets/couple-shaadi.webp"
+      },
+      {
+        "n": "Teal Arch Nikah",
+        "d": "Teal and green mosque arch with flowing orange-gold script names",
+        "bg": "linear-gradient(150deg,#06333D,#0E5A5A 55%,#2A9D8F)",
+        "ink": "#EAFBF8",
+        "acc": "#F59E0B",
+        "motif": "geometric",
+        "bgAnim": "arch",
+        "img": "/assets/nikah.jpg"
+      },
+      {
+        "n": "Rose Petal Nikah",
+        "d": "Blush petals drifting slowly over an ivory Nikah card",
+        "bg": "linear-gradient(160deg,#FFFFFF,#FDF0F3 55%,#F9DEE6)",
+        "ink": "#7A2A44",
+        "acc": "#D98E04",
+        "motif": "flowers",
+        "bgAnim": "petals",
+        "img": "/assets/nikah.jpg"
+      },
+      {
+        "n": "Mosque Arch Gold",
+        "d": "Royal blue and gold mosque-arch frame with a crescent finial",
+        "bg": "linear-gradient(150deg,#0B2A5B,#14417F 55%,#1D5FA8)",
+        "ink": "#F2F7FF",
+        "acc": "#E9CD8A",
+        "motif": "crescent",
+        "bgAnim": "arch",
+        "img": "/assets/couple-shaadi.webp"
+      },
+      {
+        "n": "Champagne Confetti Nikah",
+        "d": "Champagne silk with a gentle fall of gold confetti",
+        "bg": "linear-gradient(160deg,#FBF6EC,#F5EBD7 55%,#EFDFC0)",
+        "ink": "#54432A",
+        "acc": "#C9A227",
+        "motif": "confetti",
+        "bgAnim": "confetti",
+        "img": "/assets/nikah.jpg"
+      },
+      {
+        "n": "Cocoa Checklist Nikah",
+        "d": "Dark brown and cream checklist card — cover, names, letter, countdown, families, venue, dress code, RSVP and dua",
+        "bg": "linear-gradient(150deg,#2B1A10,#4A2E1B 55%,#6B4420)",
+        "ink": "#FBF3E4",
+        "acc": "#E9CD8A",
+        "motif": "geometric",
+        "bgAnim": "arch",
+        "img": "/assets/couple-shaadi.webp"
+      },
+      {
+        "n": "Sapphire Noor Nikah",
+        "d": "Sapphire blue with soft rays of noor behind the names",
+        "bg": "linear-gradient(150deg,#0B2A5B,#14417F 55%,#38BDF8)",
+        "ink": "#F2F7FF",
+        "acc": "#E9CD8A",
+        "motif": "sparkles",
+        "bgAnim": "sunburst",
+        "img": "/assets/couple-shaadi.webp"
+      }
+    ],
+    "Baraat": [
+      {
+        "n": "Baraat Arrival Fireworks",
+        "d": "Night sky fireworks as the groom's baraat arrives in celebration",
+        "bg": "linear-gradient(150deg,#101828,#1E2A44 55%,#34456B)",
+        "ink": "#EDF3FF",
+        "acc": "#E9CD8A",
+        "motif": "sparkles",
+        "bgAnim": "fireworks",
+        "img": "/assets/couple-shaadi.webp"
+      },
+      {
+        "n": "Dhol Procession Gold",
+        "d": "Bronze and gold arch with turning rays for the dhol-led procession",
+        "bg": "linear-gradient(150deg,#6B4420,#A8762A 55%,#E9CD8A)",
+        "ink": "#FFF6E3",
+        "acc": "#FFF3D6",
+        "motif": "music",
+        "bgAnim": "sunburst",
+        "img": "/assets/couple-shaadi.webp"
+      },
+      {
+        "n": "Crimson Baraat Curtain",
+        "d": "Deep red stage curtains with gold trim part to reveal the Baraat card",
+        "bg": "linear-gradient(150deg,#6D1220,#A4133C 55%,#C2435E)",
+        "ink": "#FFF2F3",
+        "acc": "#E9CD8A",
+        "motif": "mandala",
+        "bgAnim": "curtains",
+        "img": "/assets/couple-shaadi.webp"
+      },
+      {
+        "n": "Sehrabandi Arch",
+        "d": "Royal maroon mosque arch for the groom's sehrabandi moment",
+        "bg": "linear-gradient(150deg,#4A0C16,#7F1D2E 55%,#A8323F)",
+        "ink": "#FFF2F3",
+        "acc": "#E9CD8A",
+        "motif": "crescent",
+        "bgAnim": "arch",
+        "img": "/assets/couple-shaadi.webp"
+      },
+      {
+        "n": "Baraat Confetti Night",
+        "d": "Magenta and crimson celebration with falling confetti for the procession",
+        "bg": "linear-gradient(150deg,#57103C,#9C1D64 55%,#C2435E)",
+        "ink": "#FFF2F8",
+        "acc": "#FDE68A",
+        "motif": "confetti",
+        "bgAnim": "confetti",
+        "img": "/assets/couple-shaadi.webp"
+      },
+      {
+        "n": "Emerald Baraat Arch",
+        "d": "Emerald and gold arch welcoming the baraat to the venue",
+        "bg": "linear-gradient(150deg,#04301F,#0B5136 55%,#14532D)",
+        "ink": "#F2FBF5",
+        "acc": "#E9CD8A",
+        "motif": "crescent",
+        "bgAnim": "arch",
+        "img": "/assets/couple-shaadi.webp"
+      },
+      {
+        "n": "Marigold Baraat Welcome",
+        "d": "Marigold and turmeric glow under a golden arch for the baraat welcome",
+        "bg": "linear-gradient(150deg,#8A6D00,#E3B505 55%,#F2B134)",
+        "ink": "#2E2703",
+        "acc": "#FFF3B0",
+        "motif": "flowers",
+        "bgAnim": "arch",
+        "img": "/assets/couple-shaadi.webp"
+      },
+      {
+        "n": "Rose Petal Baraat",
+        "d": "Rose red with a slow shower of petals over the procession card",
+        "bg": "linear-gradient(150deg,#8A1C2E,#B76E79 55%,#E8A0A8)",
+        "ink": "#FFF5F5",
+        "acc": "#F3D9A4",
+        "motif": "flowers",
+        "bgAnim": "petals",
+        "img": "/assets/couple-shaadi.webp"
+      },
+      {
+        "n": "Baraat Pearl Bokeh",
+        "d": "Blush pearl bokeh for an elegant baraat evening",
+        "bg": "linear-gradient(160deg,#FFFFFF,#FDF0F3 55%,#F9DEE6)",
+        "ink": "#7A2A44",
+        "acc": "#C9A227",
+        "motif": "sparkles",
+        "bgAnim": "bokeh",
+        "img": "/assets/couple-shaadi.webp"
+      },
+      {
+        "n": "Teal Baraat Arch",
+        "d": "Teal dargah arch with gold script for the baraat celebration",
+        "bg": "linear-gradient(150deg,#04222B,#0E4A5A 55%,#177E89)",
+        "ink": "#EAFBF8",
+        "acc": "#FFD166",
+        "motif": "geometric",
+        "bgAnim": "arch",
+        "img": "/assets/couple-shaadi.webp"
+      },
+      {
+        "n": "Cocoa Checklist Baraat",
+        "d": "Dark brown and cream checklist card — cover, names, letter, countdown, families, venue, dress code, RSVP and dua",
+        "bg": "linear-gradient(150deg,#2B1A10,#4A2E1B 55%,#6B4420)",
+        "ink": "#FBF3E4",
+        "acc": "#E9CD8A",
+        "motif": "geometric",
+        "bgAnim": "arch",
+        "img": "/assets/couple-shaadi.webp"
+      },
+      {
+        "n": "Sunset Baraat Arch",
+        "d": "Sunset orange and gold arch with turning rays for the baraat evening",
+        "bg": "linear-gradient(150deg,#9A3412,#C4500F 55%,#E9CD8A)",
+        "ink": "#FFF4E0",
+        "acc": "#FFE9A8",
+        "motif": "mandala",
+        "bgAnim": "sunburst",
+        "img": "/assets/couple-shaadi.webp"
+      }
+    ],
+    "Walima": [
+      {
+        "n": "Doli Rukhsati Magenta",
+        "d": "Hot pink and magenta with floating petals for the rukhsati farewell",
+        "bg": "linear-gradient(150deg,#7A1145,#C2185B 55%,#E879A8)",
+        "ink": "#FFF2F8",
+        "acc": "#FDE68A",
+        "motif": "petals",
+        "bgAnim": "petals",
+        "img": "/assets/walima.jpg"
+      },
+      {
+        "n": "Walima Fireworks Night",
+        "d": "Midnight reception sky with bursting fireworks",
+        "bg": "linear-gradient(150deg,#101828,#1E2A44 55%,#34456B)",
+        "ink": "#EDF3FF",
+        "acc": "#E9CD8A",
+        "motif": "sparkles",
+        "bgAnim": "fireworks",
+        "img": "/assets/couple-shaadi.webp"
+      },
+      {
+        "n": "Golden Walima Arch",
+        "d": "Bronze and gold arch for the Walima reception dinner",
+        "bg": "linear-gradient(150deg,#6B4420,#A8762A 55%,#E9CD8A)",
+        "ink": "#FFF6E3",
+        "acc": "#FFF3D6",
+        "motif": "mandala",
+        "bgAnim": "arch",
+        "img": "/assets/couple-shaadi.webp"
+      },
+      {
+        "n": "Walima Sunburst Gala",
+        "d": "Royal maroon gala with turning golden sunburst rays",
+        "bg": "linear-gradient(150deg,#4A0C16,#7F1D2E 55%,#A8323F)",
+        "ink": "#FFF2F3",
+        "acc": "#E9CD8A",
+        "motif": "geometric",
+        "bgAnim": "sunburst",
+        "img": "/assets/couple-shaadi.webp"
+      },
+      {
+        "n": "Pearl Walima",
+        "d": "Blush pearl bokeh for an elegant Walima evening",
+        "bg": "linear-gradient(160deg,#FFFFFF,#FDF0F3 55%,#F9DEE6)",
+        "ink": "#7A2A44",
+        "acc": "#C9A227",
+        "motif": "sparkles",
+        "bgAnim": "bokeh",
+        "img": "/assets/walima.jpg"
+      },
+      {
+        "n": "Curtain Walima Reveal",
+        "d": "Red stage curtains with gold trim part to reveal the Walima card",
+        "bg": "linear-gradient(150deg,#6D1220,#A4133C 55%,#C2435E)",
+        "ink": "#FFF2F3",
+        "acc": "#E9CD8A",
+        "motif": "mandala",
+        "bgAnim": "curtains",
+        "img": "/assets/couple-shaadi.webp"
+      },
+      {
+        "n": "Teal Walima Arch",
+        "d": "Teal dargah arch with gold script for the Walima",
+        "bg": "linear-gradient(150deg,#04222B,#0E4A5A 55%,#177E89)",
+        "ink": "#EAFBF8",
+        "acc": "#FFD166",
+        "motif": "geometric",
+        "bgAnim": "arch",
+        "img": "/assets/walima.jpg"
+      },
+      {
+        "n": "Rose Petal Walima",
+        "d": "Rose red with a slow shower of petals over the reception card",
+        "bg": "linear-gradient(150deg,#8A1C2E,#B76E79 55%,#E8A0A8)",
+        "ink": "#FFF5F5",
+        "acc": "#F3D9A4",
+        "motif": "flowers",
+        "bgAnim": "petals",
+        "img": "/assets/couple-shaadi.webp"
+      },
+      {
+        "n": "Magenta Confetti Walima",
+        "d": "Magenta and cream celebration with falling confetti and gold sparkles",
+        "bg": "linear-gradient(150deg,#57103C,#9C1D64 55%,#C2435E)",
+        "ink": "#FFF2F8",
+        "acc": "#FDE68A",
+        "motif": "confetti",
+        "bgAnim": "confetti",
+        "img": "/assets/walima.jpg"
+      },
+      {
+        "n": "Cocoa Checklist Walima",
+        "d": "Dark brown and cream checklist card — cover, names, letter, countdown, families, venue, dress code, RSVP and dua",
+        "bg": "linear-gradient(150deg,#2B1A10,#4A2E1B 55%,#6B4420)",
+        "ink": "#FBF3E4",
+        "acc": "#E9CD8A",
+        "motif": "geometric",
+        "bgAnim": "arch",
+        "img": "/assets/couple-shaadi.webp"
+      },
+      {
+        "n": "Emerald Walima Arch",
+        "d": "Emerald and gold arch for the Walima dinner",
+        "bg": "linear-gradient(150deg,#04301F,#0B5136 55%,#14532D)",
+        "ink": "#F2FBF5",
+        "acc": "#E9CD8A",
+        "motif": "crescent",
+        "bgAnim": "arch",
+        "img": "/assets/walima.jpg"
+      },
+      {
+        "n": "Sunset Walima Arch",
+        "d": "Sunset orange and gold arch with turning rays",
+        "bg": "linear-gradient(150deg,#9A3412,#C4500F 55%,#E9CD8A)",
+        "ink": "#FFF4E0",
+        "acc": "#FFE9A8",
+        "motif": "mandala",
+        "bgAnim": "sunburst",
+        "img": "/assets/walima.jpg"
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "express": "^4.21.2",
+    "sql.js": "^1.13.0"
+  },
+  "description": "GetTogether \u2014 wedding & event invitation web app (standalone port for Hostinger). Landing page, app and Super Admin dashboard at one address.",
+  "engines": {
+    "node": ">=20"
+  },
+  "name": "gettogether-standalone",
+  "private": true,
+  "scripts": {
+    "start": "node server/index.js"
+  },
+  "type": "commonjs",
+  "version": "1.0.0"
+}
